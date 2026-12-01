@@ -2250,7 +2250,7 @@
    "slNow": 3627.05,
    "best": 3590,
    "worstUSD": -25.64,
-   "floatUSD": -0.88,
+   "floatUSD": 1.46,
    "openRiskUSD": 57.11
   },
   {
@@ -2279,7 +2279,7 @@
    "slNow": 3618.21,
    "best": 3596.89,
    "worstUSD": -45.56,
-   "floatUSD": 3.96,
+   "floatUSD": 8.64,
    "openRiskUSD": 73.12
   }
  ],
@@ -2358,7 +2358,7 @@
   "WEEKLY_REPORT_HOUR_VN": 9
  },
  "cal": {
-  "at": 1796153121644,
+  "at": 1796163929709,
   "items": [
    {
     "t": 1796391000000,
@@ -2429,6 +2429,6 @@
   "st4": -1
  },
  "aliveDay": "2026-12-01",
- "updatedAt": 1796163625906,
+ "updatedAt": 1796163929752,
  "lastWeekly": 1795917634377
 }
