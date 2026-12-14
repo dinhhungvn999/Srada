@@ -2796,11 +2796,13 @@
    "skipped": false,
    "skipWhy": null,
    "status": "open",
-   "slNow": 3664.88,
-   "best": 3650.47,
+   "slNow": 3649.8,
+   "best": 3644.07,
    "worstUSD": 0,
-   "floatUSD": 14.1,
-   "openRiskUSD": 65.38
+   "floatUSD": 37.1,
+   "openRiskUSD": 0,
+   "beMoved": true,
+   "beAt": 1797275700000
   }
  ],
  "startedAt": 1792064932162,
@@ -2954,10 +2956,10 @@
  },
  "last": {
   "t": 1797271200,
-  "price": 3665.79,
+  "price": 3663.87,
   "st4": -1
  },
  "aliveDay": "2026-12-14",
- "updatedAt": 1797275123720,
+ "updatedAt": 1797275424646,
  "lastWeekly": 1797127235292
 }
