@@ -2987,8 +2987,8 @@
    "2026-12-16",
    "2026-12-18"
   ],
-  "dayKey": "2026-12-18",
-  "dayStart": 9937.91,
+  "dayKey": "2026-12-19",
+  "dayStart": 9858.71,
   "dayLocked": false,
   "maxLocked": false,
   "phaseStartAt": 1792064932162,
@@ -3034,7 +3034,7 @@
   "WEEKLY_REPORT_HOUR_VN": 9
  },
  "cal": {
-  "at": 1797610554725,
+  "at": 1797638443214,
   "items": [
    {
     "t": 1797341400000,
@@ -3104,11 +3104,11 @@
   "maxStreak": 4
  },
  "last": {
-  "t": 1797609600,
-  "price": 3648.1,
+  "t": 1797634800,
+  "price": 3629.97,
   "st4": -1
  },
- "aliveDay": "2026-12-18",
- "updatedAt": 1797615933588,
+ "aliveDay": "2026-12-19",
+ "updatedAt": 1797638443267,
  "lastWeekly": 1797127235292
 }
