@@ -407,4 +407,6 @@ async function main() {
   console.log(`OK · H1 ${H.length} · M15 ${M15.length} · tín hiệu ${found.length} · tin nhắn ${msgs.length} · ghi file: ${!!changed}`);
 }
 export { main };
-if (!process.env.SRADA_NO_AUTORUN) main().catch(e => { console.error(e); process.exitCode = 1; });
+// Nguồn dữ liệu tạm sập (HTTP 5xx / mất mạng / thiếu nến) → chỉ cảnh báo, không báo lỗi để GitHub khỏi gửi mail liên tục
+const isOutage = e => /HTTP 5\d\d|fetch failed|ECONNRESET|ETIMEDOUT|ENOTFOUND|Thiếu dữ liệu nến/i.test(String(e && (e.message || e)) + String(e && e.cause || ''));
+if (!process.env.SRADA_NO_AUTORUN) main().catch(e => { if (isOutage(e)) { console.warn('⚠️ Nguồn dữ liệu tạm không truy cập được, bỏ qua lượt này:', e.message); return; } console.error(e); process.exitCode = 1; });
