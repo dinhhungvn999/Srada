@@ -2988,6 +2988,35 @@
    "usd": 53.55,
    "Rm": 0.72,
    "applied": true
+  },
+  {
+   "id": "day_1797890400_-1",
+   "no": 82,
+   "mode": "day",
+   "dir": -1,
+   "barT": 1797890400,
+   "entryT": 1797891300,
+   "createdAt": 1797891331036,
+   "lateMin": 1,
+   "entry": 3598.14,
+   "R": 9.509568511170462,
+   "sl": 3607.6495685111704,
+   "tp1": null,
+   "tp2": null,
+   "atr": 9.509568511170462,
+   "rsi2": 91.1,
+   "basis": 21.14,
+   "lot": 0.07,
+   "partial": 0,
+   "riskUSD": 66.57,
+   "skipped": false,
+   "skipWhy": null,
+   "status": "open",
+   "slNow": 3607.65,
+   "best": 3597.72,
+   "worstUSD": 0,
+   "floatUSD": 2.94,
+   "openRiskUSD": 66.57
   }
  ],
  "startedAt": 1792064932162,
@@ -3074,7 +3103,7 @@
   "WEEKLY_REPORT_HOUR_VN": 9
  },
  "cal": {
-  "at": 1797869734142,
+  "at": 1797891330996,
   "items": [
    {
     "t": 1798032600000,
@@ -3136,11 +3165,11 @@
   "maxStreak": 4
  },
  "last": {
-  "t": 1797872400,
-  "price": 3623.64,
+  "t": 1797886800,
+  "price": 3618.86,
   "st4": -1
  },
  "aliveDay": "2026-12-21",
- "updatedAt": 1797878729132,
+ "updatedAt": 1797891331758,
  "lastWeekly": 1797732042478
 }
