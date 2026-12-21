@@ -2987,7 +2987,7 @@
    "2026-12-16",
    "2026-12-18"
   ],
-  "dayKey": "2026-12-20",
+  "dayKey": "2026-12-21",
   "dayStart": 9858.71,
   "dayLocked": false,
   "maxLocked": false,
@@ -3034,23 +3034,15 @@
   "WEEKLY_REPORT_HOUR_VN": 9
  },
  "cal": {
-  "at": 1797724842434,
+  "at": 1797811238180,
   "items": [
    {
-    "t": 1797341400000,
-    "title": "Core PPI m/m"
+    "t": 1798032600000,
+    "title": "Core PCE Price Index m/m"
    },
    {
-    "t": 1797341400000,
-    "title": "PPI m/m"
-   },
-   {
-    "t": 1797427800000,
-    "title": "Core Retail Sales m/m"
-   },
-   {
-    "t": 1797427800000,
-    "title": "Retail Sales m/m"
+    "t": 1798032600000,
+    "title": "Final GDP q/q"
    }
   ]
  },
@@ -3104,11 +3096,11 @@
   "maxStreak": 4
  },
  "last": {
-  "t": 1797728400,
-  "price": 3633.67,
+  "t": 1797807600,
+  "price": 3671.62,
   "st4": 0
  },
- "aliveDay": "2026-12-20",
- "updatedAt": 1797732043757,
+ "aliveDay": "2026-12-21",
+ "updatedAt": 1797811238208,
  "lastWeekly": 1797732042478
 }
