@@ -3461,7 +3461,7 @@
    "slNow": 3579.44,
    "best": 3568.18,
    "worstUSD": -35.77,
-   "floatUSD": -27.16,
+   "floatUSD": -27.09,
    "openRiskUSD": 72.89
   }
  ],
@@ -3505,8 +3505,8 @@
    "2026-12-23",
    "2026-12-28"
   ],
-  "dayKey": "2026-12-28",
-  "dayStart": 9910.66,
+  "dayKey": "2026-12-29",
+  "dayStart": 10212.48,
   "dayLocked": false,
   "maxLocked": false,
   "phaseStartAt": 1792064932162,
@@ -3552,7 +3552,7 @@
   "WEEKLY_REPORT_HOUR_VN": 9
  },
  "cal": {
-  "at": 1798488038408,
+  "at": 1798498839677,
   "items": [
    {
     "t": 1798657200000,
@@ -3610,11 +3610,11 @@
   "maxStreak": 4
  },
  "last": {
-  "t": 1798491600,
+  "t": 1798495200,
   "price": 3594.42,
   "st4": -1
  },
  "aliveDay": "2026-12-28",
- "updatedAt": 1798498524185,
+ "updatedAt": 1798498839751,
  "lastWeekly": 1798336851119
 }
