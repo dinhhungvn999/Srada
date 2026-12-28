@@ -3209,6 +3209,34 @@
    "usd": -73.46,
    "Rm": -1.02,
    "applied": true
+  },
+  {
+   "id": "week_1798412400_-1",
+   "no": 88,
+   "mode": "week",
+   "dir": -1,
+   "barT": 1798412400,
+   "entryT": 1798416000,
+   "createdAt": 1798416049002,
+   "lateMin": 1,
+   "entry": 3598.29,
+   "R": 7.392081252861285,
+   "sl": 3605.6820812528613,
+   "tp1": null,
+   "tp2": null,
+   "atr": 4.92805416857419,
+   "basis": 32.06,
+   "lot": 0.1,
+   "partial": 0,
+   "riskUSD": 73.92,
+   "skipped": false,
+   "skipWhy": null,
+   "status": "open",
+   "slNow": 3605.68,
+   "best": 3598.29,
+   "worstUSD": 0,
+   "floatUSD": 48.1,
+   "openRiskUSD": 73.92
   }
  ],
  "startedAt": 1792064932162,
@@ -3248,9 +3276,10 @@
    "2026-12-18",
    "2026-12-21",
    "2026-12-22",
-   "2026-12-23"
+   "2026-12-23",
+   "2026-12-28"
   ],
-  "dayKey": "2026-12-27",
+  "dayKey": "2026-12-28",
   "dayStart": 9910.66,
   "dayLocked": false,
   "maxLocked": false,
@@ -3297,15 +3326,11 @@
   "WEEKLY_REPORT_HOUR_VN": 9
  },
  "cal": {
-  "at": 1798329636763,
+  "at": 1798416048662,
   "items": [
    {
-    "t": 1798032600000,
-    "title": "Core PCE Price Index m/m"
-   },
-   {
-    "t": 1798032600000,
-    "title": "Final GDP q/q"
+    "t": 1798657200000,
+    "title": "FOMC Meeting Minutes"
    }
   ]
  },
@@ -3359,11 +3384,11 @@
   "maxStreak": 4
  },
  "last": {
-  "t": 1798333200,
-  "price": 3614.2,
-  "st4": 0
+  "t": 1798412400,
+  "price": 3625.54,
+  "st4": -1
  },
- "aliveDay": "2026-12-27",
- "updatedAt": 1798336852225,
+ "aliveDay": "2026-12-28",
+ "updatedAt": 1798416049704,
  "lastWeekly": 1798336851119
 }
