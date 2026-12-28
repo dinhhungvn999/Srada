@@ -3235,7 +3235,7 @@
    "slNow": 3605.68,
    "best": 3590.29,
    "worstUSD": -21.6,
-   "floatUSD": 29.1,
+   "floatUSD": 38,
    "openRiskUSD": 73.92
   }
  ],
@@ -3385,10 +3385,10 @@
  },
  "last": {
   "t": 1798412400,
-  "price": 3618.37,
+  "price": 3619.11,
   "st4": -1
  },
  "aliveDay": "2026-12-28",
- "updatedAt": 1798419037302,
+ "updatedAt": 1798419323829,
  "lastWeekly": 1798336851119
 }
