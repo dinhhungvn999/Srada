@@ -3714,8 +3714,8 @@
    "status": "open",
    "slNow": 3520.37,
    "best": 3497.21,
-   "worstUSD": -52.36,
-   "floatUSD": -48.68,
+   "worstUSD": -70.04,
+   "floatUSD": -70.04,
    "openRiskUSD": 73.46
   },
   {
@@ -3740,19 +3740,25 @@
    "riskUSD": 71.82,
    "skipped": false,
    "skipWhy": null,
-   "status": "open",
+   "status": "closed",
    "slNow": 3518.3,
    "best": 3504.46,
-   "worstUSD": -52.56,
-   "floatUSD": -47.04,
-   "openRiskUSD": 71.82
+   "worstUSD": -79.08,
+   "floatUSD": 0,
+   "openRiskUSD": 0,
+   "outcome": "sl",
+   "exitPrice": 3518.2993585086474,
+   "exitAt": 1798658100000,
+   "usd": -73.92,
+   "Rm": -1.03,
+   "applied": true
   }
  ],
  "startedAt": 1792064932162,
  "acct": {
   "attempt": 1,
   "phase": 1,
-  "bal": 10221.5,
+  "bal": 10147.58,
   "peak": 10512.56,
   "days": [
    "2026-10-19",
@@ -3847,18 +3853,18 @@
  },
  "welcomed": true,
  "stats": {
-  "n": 100,
+  "n": 101,
   "win": 61,
-  "loss": 37,
+  "loss": 38,
   "flat": 2,
   "tp2": 0,
   "be": 2,
   "trail": 61,
-  "sl": 37,
+  "sl": 38,
   "time": 0,
-  "winRate": 61,
-  "usd": 221.5,
-  "avgR": 0.03,
+  "winRate": 60.396039603960396,
+  "usd": 147.58,
+  "avgR": 0.02,
   "dd": 758.49,
   "maxStreak": 4
  },
@@ -3879,27 +3885,27 @@
   "maxStreak": 2
  },
  "statsDay": {
-  "n": 87,
+  "n": 88,
   "win": 55,
-  "loss": 30,
+  "loss": 31,
   "flat": 2,
   "tp2": 0,
   "be": 2,
   "trail": 55,
-  "sl": 30,
+  "sl": 31,
   "time": 0,
-  "winRate": 63.2183908045977,
-  "usd": 146.55,
-  "avgR": 0.02,
+  "winRate": 62.5,
+  "usd": 72.63,
+  "avgR": 0.01,
   "dd": 695.15,
   "maxStreak": 4
  },
  "last": {
   "t": 1798653600,
-  "price": 3530.19,
+  "price": 3530.81,
   "st4": -1
  },
  "aliveDay": "2026-12-30",
- "updatedAt": 1798657826720,
+ "updatedAt": 1798658129673,
  "lastWeekly": 1798336851119
 }
