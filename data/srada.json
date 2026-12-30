@@ -3714,9 +3714,38 @@
    "status": "open",
    "slNow": 3520.37,
    "best": 3497.21,
-   "worstUSD": -14.44,
-   "floatUSD": -7.4,
+   "worstUSD": -17.32,
+   "floatUSD": -14.08,
    "openRiskUSD": 73.46
+  },
+  {
+   "id": "day_1798654500_-1",
+   "no": 102,
+   "mode": "day",
+   "dir": -1,
+   "barT": 1798654500,
+   "entryT": 1798655400,
+   "createdAt": 1798655457364,
+   "lateMin": 1,
+   "entry": 3506.33,
+   "R": 11.969358508647474,
+   "sl": 3518.2993585086474,
+   "tp1": null,
+   "tp2": null,
+   "atr": 11.969358508647474,
+   "rsi2": 91.7,
+   "basis": 17.28,
+   "lot": 0.06,
+   "partial": 0,
+   "riskUSD": 71.82,
+   "skipped": false,
+   "skipWhy": null,
+   "status": "open",
+   "slNow": 3518.3,
+   "best": 3505.52,
+   "worstUSD": 0,
+   "floatUSD": 4.86,
+   "openRiskUSD": 71.82
   }
  ],
  "startedAt": 1792064932162,
@@ -3867,10 +3896,10 @@
  },
  "last": {
   "t": 1798650000,
-  "price": 3520.6,
+  "price": 3522.8,
   "st4": -1
  },
  "aliveDay": "2026-12-30",
- "updatedAt": 1798655129643,
+ "updatedAt": 1798655457841,
  "lastWeekly": 1798336851119
 }
